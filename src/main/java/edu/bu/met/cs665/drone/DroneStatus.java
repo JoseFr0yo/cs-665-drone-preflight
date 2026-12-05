@@ -56,6 +56,15 @@ public final class DroneStatus {
   }
 
   /**
+   * Returns number of GPS satellites drone has available.
+   *
+   * @return number of GPS satellites
+   */
+  public int getGpsSatellites() {
+    return gpsSatellites;
+  }
+
+  /**
    * Returns the current wind at takeoff location
    *
    * @return wind speed in miles per hour
