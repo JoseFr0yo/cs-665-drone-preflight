@@ -39,7 +39,16 @@ public final class CheckResult {
   }
 
   /**
-   * Returns if the drone failed the checks.
+   * Creates a passing result.
+   *
+   * @return result that clears drone for takeoff
+   */
+  public static CheckResult pass() {
+    return new CheckResult(true, null, CLEARED_MESSAGE);
+  }
+
+  /**
+   * Creates a failing result.
    *
    * @param failedCheck the name of the check that failed
    * @param reason why the check failed
