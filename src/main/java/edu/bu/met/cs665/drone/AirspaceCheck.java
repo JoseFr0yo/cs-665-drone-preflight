@@ -2,8 +2,9 @@
  * Name: Jose Andres Leal
  * Course: CS-665 Software Designs & Patterns
  * Date: 12/05/2026
- * File Name: CheckResult.java
- * Description: Pre-flight check: pass or fail with a description.
+ * File Name: AirspaceCheck.java
+ * Description: Pre-flight check that restricts takeoff inside a
+ * no-fly zone.
  */
 
 package edu.bu.met.cs665.drone;
