@@ -10,15 +10,15 @@
 package edu.bu.met.cs665.drone;
 
 /**
- * Restricts takeoff if the drone is in a no-fly zone
+ * Restricts takeoff if the drone is in a no-fly zone.
  */
 public class AirspaceCheck extends PreflightCheck {
 
   @Override
   protected CheckResult inspect(DroneStatus status) {
     if (status.isInNoFlyZone()) {
-      return CheckResult.fail("Airspace", "Drone is inside a" +
-          "restricted no-fly zone.");
+      return CheckResult.fail("Airspace", "Drone is inside a"
+          + "restricted no-fly zone.");
     }
     return CheckResult.pass();
   }

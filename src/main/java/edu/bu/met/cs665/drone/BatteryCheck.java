@@ -15,7 +15,7 @@ package edu.bu.met.cs665.drone;
 public class BatteryCheck extends PreflightCheck {
 
   /**
-   * Lowest battery charge allowed for takeoff
+   * Lowest battery charge allowed for takeoff.
    */
   public static final int MIN_BATTERY_PERCENT = 30;
 

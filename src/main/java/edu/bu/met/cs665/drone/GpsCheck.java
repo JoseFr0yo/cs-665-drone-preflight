@@ -30,8 +30,8 @@ public class GpsCheck extends PreflightCheck {
     if (status.getGpsSatellites() < MIN_SATELLITES) {
       return CheckResult.fail(
           "GPS",
-          "Only " + status.getGpsSatellites() + "GPS satellites," +
-              "minimum is " + MIN_SATELLITES + ".");
+          "Only " + status.getGpsSatellites() + "GPS satellites,"
+              + "minimum is " + MIN_SATELLITES + ".");
     }
     return CheckResult.pass();
   }

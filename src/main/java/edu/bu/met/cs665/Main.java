@@ -28,16 +28,16 @@ import edu.bu.met.cs665.drone.WindCheck;
 public class Main {
 
   /**
-   * Runs demo
+   * Runs demo.
    */
   public static void main(String[] args) {
-    PreflightCheck preflight = PreflightCheck.chain(
-        new BatteryCheck(), new GpsCheck(), new WindCheck(),
-        new AirspaceCheck());
-
     System.out.println("Drone Pre-flight Safety Check");
     System.out.println("Chain: Battery, GPS, Wind Speed, Airspace");
     System.out.println();
+
+    PreflightCheck preflight = PreflightCheck.chain(
+        new BatteryCheck(), new GpsCheck(), new WindCheck(),
+        new AirspaceCheck());
 
     runScenario(preflight, "Cinematic drone, good conditions",
         new DroneStatus.Builder(DroneType.CINEMATIC)
@@ -64,8 +64,8 @@ public class Main {
             .batteryPercent(17)
             .build());
 
-    runScenario(preflight, "FPV drone, strong winds inside a" +
-        "no-fly zone",
+    runScenario(preflight, "FPV drone, strong winds inside a"
+            + "no-fly zone",
         new DroneStatus.Builder(DroneType.FPV)
             .batteryPercent(100)
             .windSpeedMph(29)

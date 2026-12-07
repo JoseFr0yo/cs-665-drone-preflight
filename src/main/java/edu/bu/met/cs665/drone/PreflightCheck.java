@@ -29,7 +29,7 @@ public abstract class PreflightCheck {
   private PreflightCheck next;
 
   /**
-   * Links checks together in a given order
+   * Links checks together in a given order.
    *
    * @param first the first check to run
    * @param rest the remaining checks
@@ -58,8 +58,8 @@ public abstract class PreflightCheck {
    * Runs the check, if it passes, rest of chain.
    *
    * @param status the drone's current condition
-   * @return the first failing result, or passing result if all
-   * checks cleared
+   * @return the first failing result, or passing
+   *     result if all checks cleared
    */
   public final CheckResult check(DroneStatus status) {
     CheckResult result = inspect(status);
@@ -73,8 +73,8 @@ public abstract class PreflightCheck {
    * Applies check's own safety rule.
    *
    * @param status the drone's current condition
-   * @return CheckResult's pass() if the rule is met, otherwise
-   * it's a failing result
+   * @return CheckResult's pass() if the rule is met,
+   *     otherwise it's a failing result
    */
   protected abstract CheckResult inspect(DroneStatus status);
 }

@@ -18,7 +18,8 @@ package edu.bu.met.cs665.drone;
  */
 public final class CheckResult {
 
-  private static final String CLEARED_MESSAGE = "All pre-flight checks passed. Cleared for takeoff.:";
+  private static final String CLEARED_MESSAGE =
+      "All pre-flight checks passed. Cleared for takeoff.:";
 
   private final boolean passed;
   private final String failedCheck;
@@ -68,7 +69,7 @@ public final class CheckResult {
   }
 
   /**
-   * Returns the name of failed check, or null if passed
+   * Returns the name of failed check, or null if passed.
    *
    * @return failed check's name, null if passed
    */
@@ -77,7 +78,7 @@ public final class CheckResult {
   }
 
   /**
-   * Returns result description
+   * Returns result description.
    *
    * @return result message
    */

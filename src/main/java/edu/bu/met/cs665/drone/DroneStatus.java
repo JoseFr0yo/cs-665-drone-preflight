@@ -47,7 +47,7 @@ public final class DroneStatus {
   }
 
   /**
-   * Returns current battery percentage
+   * Returns current battery percentage.
    *
    * @return battery charge from 0-100 percent
    */
@@ -65,7 +65,7 @@ public final class DroneStatus {
   }
 
   /**
-   * Returns the current wind at takeoff location
+   * Returns the current wind at takeoff location.
    *
    * @return wind speed in miles per hour
    */
@@ -85,8 +85,8 @@ public final class DroneStatus {
   @Override
   public String toString() {
     return String.format(
-        "DroneStatus[type=%s, battery=%d%%, gpsSatellites=%d, " +
-            "wind=%.1f mph, noFlyZone=%b]",
+        "DroneStatus[type=%s, battery=%d%%, gpsSatellites=%d, "
+            + "wind=%.1f mph, noFlyZone=%b]",
         droneType, batteryPercent, gpsSatellites, windSpeedMph, inNoFlyZone);
   }
 

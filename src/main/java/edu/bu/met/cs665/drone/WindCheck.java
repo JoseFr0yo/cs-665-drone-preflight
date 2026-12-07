@@ -16,7 +16,7 @@ package edu.bu.met.cs665.drone;
 public class WindCheck extends PreflightCheck {
 
   /**
-   * Strongest wind in mph allowed for takeoff
+   * Strongest wind in mph allowed for takeoff.
    */
   public static final double MAX_WIND_MPH = 20.0;
 
@@ -25,8 +25,8 @@ public class WindCheck extends PreflightCheck {
     if (status.getWindSpeedMph() > MAX_WIND_MPH) {
       return CheckResult.fail(
           "Wind",
-          "Wind at " + status.getWindSpeedMph() + " mph, maximum" +
-              "is " + MAX_WIND_MPH + " mph.");
+          "Wind at " + status.getWindSpeedMph() + " mph, maximum"
+              + "is " + MAX_WIND_MPH + " mph.");
     }
     return CheckResult.pass();
   }
